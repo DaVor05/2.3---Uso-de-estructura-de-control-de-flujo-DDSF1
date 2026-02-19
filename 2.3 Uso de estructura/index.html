@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Evaluador de Números</title>
+    <style>
+        /* Clases para la manipulación del DOM (Colores) */
+        .rojo { color: red; font-weight: bold; }
+        .azul { color: blue; font-weight: bold; }
+        .naranja { color: orange; font-weight: bold; }
+        .verde { color: green; font-weight: bold; }
+        
+        body { font-family: Arial, sans-serif; padding: 20px; line-height: 1.6; }
+        .controles { margin-bottom: 20px; }
+        #resultado { font-size: 1.2em; height: 1.5em; }
+    </style>
+</head>
+<body>
+
+    <h2>Control de Flujo</h2>
+    
+    <div class="controles">
+        <input type="text" id="numeroInput" placeholder="Ingresa un número">
+        <button id="btnEvaluar">Evaluar</button>
+        <button id="btnLimpiar">Limpiar</button>
+    </div>
+
+    <p id="resultado"></p>
+
+    <h3>Historial de números:</h3>
+    <ul id="listaHistorial"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>
